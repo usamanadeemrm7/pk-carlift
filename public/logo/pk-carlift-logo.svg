@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="PK Carlift Logo">
+  <defs>
+    <path id="topArc" d="M 60,200 A 140,140 0 0,1 340,200" fill="none"/>
+    <path id="bottomArc" d="M 340,200 A 140,140 0 0,1 60,200" fill="none"/>
+  </defs>
+  <!-- Outer red ring -->
+  <circle cx="200" cy="200" r="195" fill="#D61F26"/>
+  <circle cx="200" cy="200" r="185" fill="#FFFFFF"/>
+  <!-- Green inner circle -->
+  <circle cx="200" cy="200" r="165" fill="#006B2E"/>
+  <!-- Inner red border -->
+  <circle cx="200" cy="200" r="130" fill="none" stroke="#D61F26" stroke-width="3"/>
+  <!-- Top text -->
+  <text fill="#FFFFFF" font-family="Georgia, serif" font-size="18" font-weight="600" letter-spacing="2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">FRONT LINE PASSENGER TRANSPORT</textPath>
+  </text>
+  <!-- PK letters -->
+  <text x="200" y="215" text-anchor="middle" fill="#FFFFFF" font-family="Arial Black, sans-serif" font-size="72" font-weight="900" stroke="#D61F26" stroke-width="2">PK</text>
+  <!-- Center star -->
+  <polygon points="200,155 203,165 213,165 205,172 208,182 200,176 192,182 195,172 187,165 197,165" fill="#D61F26"/>
+  <!-- Top stars arc -->
+  <polygon transform="translate(160,130)" points="0,-8 2.5,-2 8.5,-2 3.5,2 5.5,8 0,4 -5.5,8 -3.5,2 -8.5,-2 -2.5,-2" fill="#D61F26"/>
+  <polygon transform="translate(200,118)" points="0,-8 2.5,-2 8.5,-2 3.5,2 5.5,8 0,4 -5.5,8 -3.5,2 -8.5,-2 -2.5,-2" fill="#D61F26"/>
+  <polygon transform="translate(240,130)" points="0,-8 2.5,-2 8.5,-2 3.5,2 5.5,8 0,4 -5.5,8 -3.5,2 -8.5,-2 -2.5,-2" fill="#D61F26"/>
+  <!-- Bottom stars arc -->
+  <polygon transform="translate(160,270)" points="0,8 2.5,2 8.5,2 3.5,-2 5.5,-8 0,-4 -5.5,-8 -3.5,-2 -8.5,2 -2.5,2" fill="#D61F26"/>
+  <polygon transform="translate(200,282)" points="0,8 2.5,2 8.5,2 3.5,-2 5.5,-8 0,-4 -5.5,-8 -3.5,-2 -8.5,2 -2.5,2" fill="#D61F26"/>
+  <polygon transform="translate(240,270)" points="0,8 2.5,2 8.5,2 3.5,-2 5.5,-8 0,-4 -5.5,-8 -3.5,-2 -8.5,2 -2.5,2" fill="#D61F26"/>
+  <!-- Bottom trio -->
+  <polygon transform="translate(175,310)" points="0,6 2,1.5 6.5,1.5 2.5,-1.5 4,-6 0,-3 -4,-6 -2.5,-1.5 -6.5,1.5 -2,1.5" fill="#D61F26"/>
+  <polygon transform="translate(200,318)" points="0,6 2,1.5 6.5,1.5 2.5,-1.5 4,-6 0,-3 -4,-6 -2.5,-1.5 -6.5,1.5 -2,1.5" fill="#D61F26"/>
+  <polygon transform="translate(225,310)" points="0,6 2,1.5 6.5,1.5 2.5,-1.5 4,-6 0,-3 -4,-6 -2.5,-1.5 -6.5,1.5 -2,1.5" fill="#D61F26"/>
+</svg>
